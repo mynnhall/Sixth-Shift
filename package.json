@@ -1,11 +1,9 @@
 {
-  "name": "sixth-shift",
+  "name": "sixth-shift-rooms",
   "version": "1.0.0",
-  "private": true,
-  "scripts": {
-    "start": "node server.js"
-  },
-  "dependencies": {
-    "ws": "^8.18.3"
-  }
+  "description": "Pairs hosts and guests of Sixth Shift by a room code and passes their packets on.",
+  "main": "server.js",
+  "scripts": { "start": "node server.js", "test": "node test.js" },
+  "engines": { "node": ">=18" },
+  "private": true
 }
